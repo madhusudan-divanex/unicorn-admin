@@ -1,0 +1,105 @@
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-badge.approved {
+  background: rgba(0, 255, 136, 0.15);
+  color: #00c853;
+  border: 1px solid rgba(0, 255, 136, 0.4);
+}
+
+.status-badge.pending {
+  background: rgba(255, 193, 7, 0.15);
+  color: #ffb300;
+  border: 1px solid rgba(255, 193, 7, 0.4);
+}
+
+.status-badge.completed {
+  background: rgba(33, 150, 243, 0.15);
+  color: #2196f3;
+  border: 1px solid rgba(33, 150, 243, 0.4);
+}
+
+.custom-badge {
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.custom-badge.deposit {
+  background: rgba(0, 255, 136, 0.15);
+  color: #00c853;
+  border: 1px solid rgba(0, 255, 136, 0.4);
+}
+
+/* withdraw */
+.custom-badge.withdraw {
+  background: rgba(255, 58, 41, 0.15);
+  color: #ff3a29;
+  border: 1px solid rgba(255, 58, 41, 0.4);
+}
+
+.txn-amount-tag {
+  padding: 6px 12px;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.txn-deposit {
+  color: #00c853;
+}
+
+.txn-withdraw {
+  color: #ff3a29;
+}
+
+.txn-approved {
+  color: #2196f3;
+}
+
+.txn-amount-tag {
+  padding: 6px 12px;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.txn-deposit {
+  color: #00c853;
+}
+
+.txn-withdraw {
+  color: #ff3a29;
+}
+
+.txn-approved {
+  color: #2196f3;
+}
+
+/* Price Badge end */
+
+.status-select {
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.status-pending {
+  color: #ffb300;
+}
+
+.status-complete {
+  color: #00c853;
+}
+
+.status-cancel {
+  color: #ff3a29;
+}

@@ -1,0 +1,27 @@
+.chat-scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 10px;
+    scroll-behavior: smooth;
+    min-height: 600px;
+    height: 600px;
+    max-height: 600px;
+}
+
+/* Custom Scrollbar */
+.chat-scroll-area::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-scroll-area::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.chat-scroll-area::-webkit-scrollbar-thumb {
+    background: #6c757d;
+    border-radius: 10px;
+}
+
+.chat-scroll-area::-webkit-scrollbar-thumb:hover {
+    background: #5a6268;
+}

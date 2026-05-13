@@ -1,0 +1,10 @@
+.d-flex span{
+    margin: 10px 0px 10px 20px;
+    width: 50%;
+}
+.d-flex input{
+    margin: 20px;
+}
+.d-flex textarea{
+    margin: 20px;
+}

@@ -1,0 +1,24 @@
+.aed-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.aed-box .form-control {
+  border-radius: 0.375rem 0 0 0.375rem;
+}
+.aed-box .currency-bx {
+  width: 100px;
+  border-radius: 0 0.375rem 0.375rem 0;
+  border-left: 0;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+    font-weight: 400;
+}
+.user-info .form-control{
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.form-control:disabled {
+    background-color: transparent;
+    opacity: 1;
+}
