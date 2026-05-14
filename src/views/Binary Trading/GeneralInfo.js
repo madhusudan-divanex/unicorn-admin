@@ -717,7 +717,7 @@ const GeneralInfo = () => {
 
 
                                     <h4>Images</h4>
-                                    {/* <CCol sm={6} className='mb-3'>
+                                    <CCol sm={6} className='mb-3'>
                                         <CFormLabel>Review Image</CFormLabel>
                                         <CFormInput
                                             type='file'
@@ -734,7 +734,7 @@ const GeneralInfo = () => {
                                                 <img src={`${base_url}/${generalInfo.reviewImg}`} alt="Review " style={{ maxHeight: '150px' }} />
                                             </div>
                                         )}
-                                    </CCol> */}
+                                    </CCol>
                                     {/* <CCol sm={6} className='mb-3'>
                                         <CFormLabel>Contact Image</CFormLabel>
                                         <CFormInput

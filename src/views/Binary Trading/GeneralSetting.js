@@ -25,7 +25,8 @@ const GeneralSetting = () => {
         firstBonus: 30,
         profitPercent: 50,
         dollerToInr: 87,
-       commission:0
+        depositBonus: 0,
+        commission: 0
     });
 
     // Fetch data
@@ -71,7 +72,7 @@ const GeneralSetting = () => {
             }
         } catch (error) {
             toast.error(error.message);
-        }finally{
+        } finally {
             setLoading(false)
         }
     };
@@ -88,27 +89,27 @@ const GeneralSetting = () => {
 
     return (
         <>
-        {loading?<Loader/>
-        :<div className='container-fluid mt-4'>
-            <div className='card'>
-                <div className='card-header'>
-                    <h4 className='card-title mb-0'>General Setting</h4>
-                </div>
-                <div className='card-body'>
-                    <form onSubmit={handleSubmit}>
-                        <CRow className='mb-3'>
+            {loading ? <Loader />
+                : <div className='container-fluid mt-4'>
+                    <div className='card'>
+                        <div className='card-header'>
+                            <h4 className='card-title mb-0'>General Setting</h4>
+                        </div>
+                        <div className='card-body'>
+                            <form onSubmit={handleSubmit}>
+                                <CRow className='mb-3'>
 
-                            <CCol sm={6} className='mb-3'>
-                                <CFormLabel>Min Trade Amount</CFormLabel>
-                                <CFormInput
-                                    type='text'
-                                    name='minTradeAmount'
-                                    value={generalSetting.minTradeAmount}
-                                    onChange={handleChange}
-                                    required
-                                />
-                            </CCol>
-                            {/* <CCol sm={6} className='mb-3'>
+                                    <CCol sm={6} className='mb-3'>
+                                        <CFormLabel>Min Trade Amount</CFormLabel>
+                                        <CFormInput
+                                            type='text'
+                                            name='minTradeAmount'
+                                            value={generalSetting.minTradeAmount}
+                                            onChange={handleChange}
+                                            required
+                                        />
+                                    </CCol>
+                                    {/* <CCol sm={6} className='mb-3'>
                                 <CFormLabel>Max Trade Amount</CFormLabel>
                                 <CFormInput
                                     type='text'
@@ -119,43 +120,47 @@ const GeneralSetting = () => {
                                 />
                             </CCol> */}
 
-                            <CCol sm={6} className='mb-3'>
-                                <CFormLabel>Profit Percent</CFormLabel>
-                                <CFormInput name='profitPercent' type='number' min={0} max={100} required value={generalSetting.profitPercent} onChange={handleChange} className='form-control' />
-                            </CCol>
-                            <CCol sm={6} className='mb-3'>
-                                <CFormLabel>Demo Wallet Amount</CFormLabel>
-                                <CFormInput name='demoAmount' type='text' required value={generalSetting.demoAmount} onChange={handleChange} className='form-control' />
-                            </CCol>
-                            <CCol sm={6} className='mb-3'>
-                                <CFormLabel>First Order Bonus (%)</CFormLabel>
-                                <CFormInput name='firstBonus' min={0} max={100} type='number' required value={generalSetting.firstBonus} onChange={handleChange} className='form-control' />
-                            </CCol>
-                            <CCol sm={6} className='mb-3'>
-                                <CFormLabel>INR in 1 USD </CFormLabel>
-                                <CFormInput name='dollerToInr' min={0} type='number' required value={generalSetting.dollerToInr} onChange={handleChange} className='form-control' />
-                            </CCol>
-                            <CCol sm={6} className='mb-3'>
-                                <CFormLabel>Commission % </CFormLabel>
-                                <CFormInput name='commission' min={0} max={100} type='number' required value={generalSetting.commission} onChange={handleChange} className='form-control' />
-                            </CCol>
-                            <div className='d-flex'>
-                                <CCol xs={6} className='text-center'>
-                                    <CButton className='btn btn-secondary' onClick={getGeneralSettingData} type='button'>Reset</CButton>
-                                </CCol>
+                                    <CCol sm={6} className='mb-3'>
+                                        <CFormLabel>Profit Percent</CFormLabel>
+                                        <CFormInput name='profitPercent' type='number' min={0} max={100} required value={generalSetting.profitPercent} onChange={handleChange} className='form-control' />
+                                    </CCol>
+                                    <CCol sm={6} className='mb-3'>
+                                        <CFormLabel>Demo Wallet Amount</CFormLabel>
+                                        <CFormInput name='demoAmount' type='text' required value={generalSetting.demoAmount} onChange={handleChange} className='form-control' />
+                                    </CCol>
+                                    <CCol sm={6} className='mb-3'>
+                                        <CFormLabel>First Order Bonus (%)</CFormLabel>
+                                        <CFormInput name='firstBonus' min={0} max={100} type='number' required value={generalSetting.firstBonus} onChange={handleChange} className='form-control' />
+                                    </CCol>
+                                    <CCol sm={6} className='mb-3'>
+                                        <CFormLabel>Deposit Bonus (%)</CFormLabel>
+                                        <CFormInput name='depositBonus' min={0} max={100} type='number' required value={generalSetting.depositBonus} onChange={handleChange} className='form-control' />
+                                    </CCol>
+                                    <CCol sm={6} className='mb-3'>
+                                        <CFormLabel>INR in 1 USD </CFormLabel>
+                                        <CFormInput name='dollerToInr' min={0} type='number' required value={generalSetting.dollerToInr} onChange={handleChange} className='form-control' />
+                                    </CCol>
+                                    <CCol sm={6} className='mb-3'>
+                                        <CFormLabel>Commission % </CFormLabel>
+                                        <CFormInput name='commission' min={0} max={100} type='number' required value={generalSetting.commission} onChange={handleChange} className='form-control' />
+                                    </CCol>
+                                    <div className='d-flex'>
+                                        <CCol xs={6} className='text-center'>
+                                            <CButton className='btn btn-secondary' onClick={getGeneralSettingData} type='button'>Reset</CButton>
+                                        </CCol>
 
-                                <CCol xs={6} className='text-center'>
-                                    <CButton className='btn btn-primary' type='submit'>Save Data</CButton>
-                                </CCol>
-                            </div>
+                                        <CCol xs={6} className='text-center'>
+                                            <CButton className='btn btn-primary' type='submit'>Save Data</CButton>
+                                        </CCol>
+                                    </div>
 
-                        </CRow>
-                    </form>
-                </div>
+                                </CRow>
+                            </form>
+                        </div>
 
 
-            </div>
-        </div>}
+                    </div>
+                </div>}
         </>
     );
 };
